@@ -1,0 +1,54 @@
+{
+ "run": "temperature-1",
+ "settings": {
+  "hard": false,
+  "rows": 256,
+  "temperature": 1.0,
+  "learn_temperature": false
+ },
+ "steps": 4000,
+ "parameters": 390369,
+ "minutes": 2.5979875127474465,
+ "history": [
+  {
+   "step": 500,
+   "loss": 4.626258850097656,
+   "temperature": 1.0
+  },
+  {
+   "step": 1000,
+   "loss": 4.607118606567383,
+   "temperature": 1.0
+  },
+  {
+   "step": 1500,
+   "loss": 4.601139068603516,
+   "temperature": 1.0
+  },
+  {
+   "step": 2000,
+   "loss": 4.595223903656006,
+   "temperature": 1.0
+  },
+  {
+   "step": 2500,
+   "loss": 4.5976667404174805,
+   "temperature": 1.0
+  },
+  {
+   "step": 3000,
+   "loss": 4.594176292419434,
+   "temperature": 1.0
+  },
+  {
+   "step": 3500,
+   "loss": 4.600405693054199,
+   "temperature": 1.0
+  },
+  {
+   "step": 4000,
+   "loss": 4.593057155609131,
+   "temperature": 1.0
+  }
+ ]
+}

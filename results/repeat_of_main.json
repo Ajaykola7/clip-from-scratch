@@ -1,0 +1,49 @@
+{
+ "pictures": {
+  "seen": 1200,
+  "held": 600,
+  "pairs": 2000,
+  "mixed": 1000
+ },
+ "combinations": {
+  "seen": 24,
+  "held_out": 6
+ },
+ "runs": {
+  "main": {
+   "temperature": 0.039637971460158544,
+   "one_seen": {
+    "right": 1.0,
+    "colour_right": 1.0,
+    "shape_right": 1.0,
+    "guessed_a_held_out_combination": 0.0
+   },
+   "one_held_out": {
+    "right": 0.7566666666666667,
+    "colour_right": 1.0,
+    "shape_right": 0.7566666666666667,
+    "guessed_a_held_out_combination": 0.7566666666666667
+   },
+   "two": {
+    "colours_swapped": 0.488,
+    "relation_reversed": 0.513,
+    "both": 0.239,
+    "mean_gap_colours": -8.818805099508609e-07,
+    "mean_gap_relation": 8.573225204600021e-05
+   },
+   "two_with_held_out": {
+    "colours_swapped": 0.486,
+    "relation_reversed": 0.502,
+    "both": 0.23,
+    "mean_gap_colours": -1.5018522390164435e-05,
+    "mean_gap_relation": -7.681667739234399e-06
+   },
+   "finding": {
+    "sentences": 1125,
+    "first": 0.256,
+    "in_first_five": 0.9205,
+    "picture_for_sentence": 0.272
+   }
+  }
+ }
+}

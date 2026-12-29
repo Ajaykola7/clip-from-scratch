@@ -1,0 +1,154 @@
+{
+ "pictures": {
+  "seen": 1200,
+  "held": 600,
+  "pairs": 2000,
+  "mixed": 1000
+ },
+ "combinations": {
+  "seen": 24,
+  "held_out": 6
+ },
+ "runs": {
+  "main": {
+   "temperature": 0.039470506432567505,
+   "one_seen": {
+    "right": 1.0,
+    "colour_right": 1.0,
+    "shape_right": 1.0,
+    "guessed_a_held_out_combination": 0.0
+   },
+   "one_held_out": {
+    "right": 0.8183333333333334,
+    "colour_right": 1.0,
+    "shape_right": 0.8183333333333334,
+    "guessed_a_held_out_combination": 0.8183333333333334
+   },
+   "two": {
+    "colours_swapped": 0.4985,
+    "relation_reversed": 0.497,
+    "both": 0.2465,
+    "mean_gap_colours": -1.8334388869334362e-06,
+    "mean_gap_relation": 4.537522909231484e-05
+   },
+   "two_with_held_out": {
+    "colours_swapped": 0.493,
+    "relation_reversed": 0.527,
+    "both": 0.252,
+    "mean_gap_colours": -8.004188202903606e-06,
+    "mean_gap_relation": 9.100204624701291e-05
+   },
+   "finding": {
+    "sentences": 1125,
+    "first": 0.247,
+    "in_first_five": 0.919,
+    "picture_for_sentence": 0.2577777777777778
+   }
+  },
+  "hard-negatives": {
+   "temperature": 0.03550218767009174,
+   "one_seen": {
+    "right": 1.0,
+    "colour_right": 1.0,
+    "shape_right": 1.0,
+    "guessed_a_held_out_combination": 0.0
+   },
+   "one_held_out": {
+    "right": 0.8466666666666667,
+    "colour_right": 1.0,
+    "shape_right": 0.8466666666666667,
+    "guessed_a_held_out_combination": 0.8466666666666667
+   },
+   "two": {
+    "colours_swapped": 1.0,
+    "relation_reversed": 1.0,
+    "both": 1.0,
+    "mean_gap_colours": 0.2908722460269928,
+    "mean_gap_relation": 0.5090428590774536
+   },
+   "two_with_held_out": {
+    "colours_swapped": 1.0,
+    "relation_reversed": 1.0,
+    "both": 1.0,
+    "mean_gap_colours": 0.2657039761543274,
+    "mean_gap_relation": 0.432466596364975
+   },
+   "finding": {
+    "sentences": 1125,
+    "first": 0.648,
+    "in_first_five": 1.0,
+    "picture_for_sentence": 0.6426666666666667
+   }
+  },
+  "small-batch": {
+   "temperature": 0.03730999257483554,
+   "one_seen": {
+    "right": 1.0,
+    "colour_right": 1.0,
+    "shape_right": 1.0,
+    "guessed_a_held_out_combination": 0.0
+   },
+   "one_held_out": {
+    "right": 0.8433333333333334,
+    "colour_right": 1.0,
+    "shape_right": 0.8433333333333334,
+    "guessed_a_held_out_combination": 0.8433333333333334
+   },
+   "two": {
+    "colours_swapped": 0.513,
+    "relation_reversed": 0.474,
+    "both": 0.243,
+    "mean_gap_colours": 7.04042031429708e-05,
+    "mean_gap_relation": -0.00025679662940092385
+   },
+   "two_with_held_out": {
+    "colours_swapped": 0.514,
+    "relation_reversed": 0.491,
+    "both": 0.257,
+    "mean_gap_colours": -1.2616694220923819e-05,
+    "mean_gap_relation": 8.959496335592121e-05
+   },
+   "finding": {
+    "sentences": 1125,
+    "first": 0.2405,
+    "in_first_five": 0.899,
+    "picture_for_sentence": 0.256
+   }
+  },
+  "temperature-1": {
+   "temperature": 1.0,
+   "one_seen": {
+    "right": 0.43083333333333335,
+    "colour_right": 1.0,
+    "shape_right": 0.43083333333333335,
+    "guessed_a_held_out_combination": 0.034166666666666665
+   },
+   "one_held_out": {
+    "right": 0.13,
+    "colour_right": 1.0,
+    "shape_right": 0.13,
+    "guessed_a_held_out_combination": 0.13
+   },
+   "two": {
+    "colours_swapped": 0.4995,
+    "relation_reversed": 0.4905,
+    "both": 0.234,
+    "mean_gap_colours": 2.0152330648670613e-07,
+    "mean_gap_relation": -1.257061938986226e-07
+   },
+   "two_with_held_out": {
+    "colours_swapped": 0.528,
+    "relation_reversed": 0.486,
+    "both": 0.263,
+    "mean_gap_colours": 5.958676410955377e-06,
+    "mean_gap_relation": -2.4090409169730265e-06
+   },
+   "finding": {
+    "sentences": 1125,
+    "first": 0.0345,
+    "in_first_five": 0.1555,
+    "picture_for_sentence": 0.029333333333333333
+   }
+  }
+ }
+}
